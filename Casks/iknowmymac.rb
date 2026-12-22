@@ -1,6 +1,6 @@
 cask "iknowmymac" do
-  version "1.9.7,216"
-  sha256 "894dae6b7561571821b887bfe964877e0f7f4a17c36897b68878d0130ce5c8b6"
+  version "2.0.0,223"
+  sha256 "32766d9fd372845a6a92c850b1f3854b1a2dd802c857646ae971c019dfbb4f5b"
 
   url "https://iknowmymac.com/downloads/iKnowMyMac-#{version.csv.first}-#{version.csv.second}.dmg"
   name "iKnowMyMac"
